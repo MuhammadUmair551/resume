@@ -1,17 +1,25 @@
+import Header from './components/Header'
+import Profile from './components/Profile'
+import Projects from './components/Projects'
+import Education from './components/Education'
+import Skills from './components/Skills'
+
 export default function App() {
   return (
-    <main className="resume-page">
+    <main className="resume-page" role="main">
+      <Header />
 
-      <h1 className="heading-xl">
-        Muhammad Umair
-      </h1>
+      <div className="mt-[14px] grid grid-cols-[1fr_56mm] gap-[18px]">
+        <div>
+          <Profile />
+          <Projects />
+        </div>
 
-      <p className="mt-4 body max-w-2xl">
-        Frontend Developer focused on building modern,
-        responsive and accessible web applications using
-        React and Tailwind CSS.
-      </p>
-
+        <aside>
+          <Education />
+          <Skills />
+        </aside>
+      </div>
     </main>
-  );
+  )
 }
