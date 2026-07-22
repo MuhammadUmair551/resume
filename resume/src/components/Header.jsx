@@ -93,6 +93,15 @@ export default function Header() {
             <Globe size={11} strokeWidth={1.5} className="shrink-0" />
             <span>{contact.portfolio}</span>
           </a>
+          <a
+            href={`https://${contact.github}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-[5px] hover:text-accent transition-colors no-underline text-ink-700"
+          >
+            <GitHubIcon size={11} strokeWidth={1.5} className="shrink-0"/>
+            <span>{contact.github}</span>
+          </a>
         </address>
       </div>
     </header>

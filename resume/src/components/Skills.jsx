@@ -23,8 +23,9 @@ export default function Skills() {
       </h2>
       <SkillGroup title="Languages" items={skills.languages} />
       <SkillGroup title="Frontend" items={skills.frontend} />
+      <SkillGroup title="Libraries & State Management" items={skills.libraries} />
       <SkillGroup title="Tools & Technologies" items={skills.tools} />
-      <SkillGroup title="Currently Learning" items={skills.learning} />
+      <SkillGroup title="Backend (Learning)" items={skills.learning} />
     </section>
   )
 }

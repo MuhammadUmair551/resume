@@ -7,6 +7,7 @@ export const resumeData = {
         location: 'Karachi, Pakistan',
         linkedin: 'linkedin.com/in/muhammad-umair-992393316',
         portfolio: 'umairfolio511.netlify.app',
+        github: 'github.com/MuhammadUmair551',
     },
     profile: `Computer Science student focused on frontend development with React. Comfortable with component-based UI architecture, state management, and animation-driven interfaces through hands-on project work, and currently expanding into backend fundamentals with Node.js and Express toward full MERN stack development. Looking for an internship or junior role to build production experience within a team.`,
     education: {
@@ -18,7 +19,8 @@ export const resumeData = {
     skills: {
         languages: ['JavaScript (ES6+)'],
         frontend: ['React.js', 'HTML5', 'CSS3', 'Tailwind CSS'],
-        tools: ['Git & Github', 'REST APIs', 'Vite', 'npm'],
+        libraries: ['React Router', 'Zustand','Redux Toolkit', 'Framer Motion', 'GSAP', 'React Hook Form', 'Zod'],
+        tools: ['Git & GitHub', 'REST APIs', 'Vite', 'npm'],
         learning: ['Node.js', 'MongoDB', 'Express.js'],
     },
     projects: [
@@ -27,7 +29,7 @@ export const resumeData = {
             subtitle: 'Freelancer Client Portal',
             tech: 'React • Zustand • Tailwind CSS • React Router • React Hook Form • Zod • Framer Motion',
             bullets: [
-                'Build a frontend SaaS application where freelancers can share a public project link with clients.',
+                'Built a frontend SaaS application where freelancers can share a public project link with clients.',
                 'Developed a client portal that displays project progress, milestones, files, invoices, and feedback without requiring client authentication.',
                 'Used Zustand for global state management, React Hook Form + Zod for form validation, and Tailwind CSS for responsive UI development.',
                 'Created reusable React components, smooth animations with Framer Motion, and project search/filter functionality.',
@@ -38,7 +40,7 @@ export const resumeData = {
         {
             name: 'Whirl',
             subtitle: '',
-            tech: 'React • Javascript • Tailwind CSS • GSAP • Zustand',
+            tech: 'React • JavaScript • Tailwind CSS • GSAP • Zustand',
             bullets: [
                 'Built Whirl, a responsive React/Vite snack brand website with a modern UI, animated flavor cards, and smooth page interactions using GSAP and Framer Motion.',
                 'Implemented interactive product features including flavor detail drawers, add-to-bag feedback, and a lightweight shopping bag system using Zustand.',
