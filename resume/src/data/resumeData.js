@@ -17,9 +17,9 @@ export const resumeData = {
         location: 'Karachi, Pakistan',
     },
     skills: {
-        languages: ['JavaScript (ES6+)'],
+        languages: ['JavaScript (ES6+)', 'TypeScript'],
         frontend: ['React.js', 'HTML5', 'CSS3', 'Tailwind CSS'],
-        libraries: ['React Router', 'Zustand','Redux Toolkit', 'Framer Motion', 'GSAP', 'React Hook Form', 'Zod'],
+        libraries: ['React Router', 'Zustand', 'Redux Toolkit', 'Framer Motion', 'GSAP', 'React Hook Form', 'Zod'],
         tools: ['Git & GitHub', 'REST APIs', 'Vite', 'npm'],
         learning: ['Node.js', 'MongoDB', 'Express.js'],
     },
@@ -52,9 +52,9 @@ export const resumeData = {
         {
             name: 'CAIRN',
             subtitle: 'Personal Kanban Board',
-            tech: 'React 19 • Tailwind CSS • Context API • LocalStorage',
+            tech: 'React 19 • Tailwind CSS • Context API • LocalStorage • HTML5 Drag API • TypeScript • Framer Motion',
             bullets: [
-                'Architected and built a full-featured Kanban board with custom claymorphism design system, implementing drag-and-drop (HTML5 Drag API), full CRUD operations, virtualized task lists (Intersection Observer), and localStorage persistence, all without any backend dependencies',
+                'Architected and built a full-featured Kanban board using React and TypeScript, with a custom claymorphism design system, HTML5 Drag API, full CRUD operations, virtualized task lists, and localStorage persistence.',
                 'Designed and developed complete authentication flow (register/login) using Context API and localStorage, with responsive layout, light/dark themes, keyboard shortcuts, and comprehensive accessibility support (ARIA, focus management, screen reader compatibility)'
             ],
             liveDemo: 'https://cairn-kanban.netlify.app/',
