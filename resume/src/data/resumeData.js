@@ -40,11 +40,11 @@ export const resumeData = {
         {
             name: 'Whirl',
             subtitle: '',
-            tech: 'React • JavaScript • Tailwind CSS • GSAP • Zustand',
+            tech: 'React • JavaScript • Typescript • Tailwind CSS • GSAP • Zustand',
             bullets: [
-                'Built Whirl, a responsive React/Vite snack brand website with a modern UI, animated flavor cards, and smooth page interactions using GSAP and Framer Motion.',
-                'Implemented interactive product features including flavor detail drawers, add-to-bag feedback, and a lightweight shopping bag system using Zustand.',
-                'Added multi-page routing with React Router, custom branding elements, responsive layouts, and polished navigation behavior for a clean user experience.',
+                'Built Whirl, a responsive React/Vite snack brand website using TypeScript, with a modern UI, animated flavor cards, and smooth page interactions powered by GSAP and Framer Motion.',
+                'Implemented interactive product features including typed flavor-detail drawers, add-to-bag feedback, and a lightweight shopping bag system using Zustand.',
+                'Added multi-page routing with React Router, reusable typed components and props, custom branding elements, responsive layouts, and polished navigation behavior for a clean user experience.',
             ],
             liveDemo: 'https://whirl-snack.netlify.app/',
             github: 'https://github.com/MuhammadUmair551/Whirl',
