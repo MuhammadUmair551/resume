@@ -20,7 +20,7 @@ export const resumeData = {
         languages: ['JavaScript (ES6+)', 'TypeScript'],
         frontend: ['React.js', 'HTML5', 'CSS3', 'Tailwind CSS'],
         libraries: ['React Router', 'Zustand', 'Redux Toolkit', 'Framer Motion', 'GSAP', 'React Hook Form', 'Zod'],
-        tools: ['Git & GitHub', 'REST APIs', 'Vite', 'npm'],
+        tools: ['Git & GitHub', 'Vite', 'npm'],
         learning: ['Node.js', 'MongoDB', 'Express.js'],
     },
     projects: [
